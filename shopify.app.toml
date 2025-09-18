@@ -1,0 +1,17 @@
+# shopify.app.toml
+client_id = "a93d363e1d825062efc517be19cc058e"
+name = "fe-checkout"
+application_url = "https://shopify.dev/apps/default-app-home"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2025-07"
+
+[access_scopes]
+scopes = ""
+
+[auth]
+redirect_urls = ["https://shopify.dev/apps/default-app-home/api/auth"]
